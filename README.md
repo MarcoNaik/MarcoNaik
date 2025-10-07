@@ -2,5 +2,5 @@ dev and arts student
 
 marcogomezf@gmail.com
 
-videogames https://marc00099.itch.io/
+personal: https://marcokueks.dev/
 
