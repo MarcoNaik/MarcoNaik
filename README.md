@@ -1,6 +1,7 @@
-dev and arts student
+dev and arts
 
-marcogomezf@gmail.com
+marco@struere.dev
 
-personal: https://marcokueks.dev/
 
+me: https://marcokueks.dev/
+also me: https://struere.dev
